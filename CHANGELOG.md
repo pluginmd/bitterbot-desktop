@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.19.0](https://github.com/Bitterbot-AI/bitterbot-desktop/compare/v1.18.0...v1.19.0) (2026-12-20)
+
+
+### Features
+
+* **circles:** add scoped browser guest answers, host approval and signed receipts (12A) ([430ba01](https://github.com/Bitterbot-AI/bitterbot-desktop/commit/430ba014e6163b7664aa0a3110344ca168f06691))
+* **circles:** separate private assistance and link chat, offers and personal work (phases 9–12) ([8cd0b2b](https://github.com/Bitterbot-AI/bitterbot-desktop/commit/8cd0b2bb2a4e5ae5278968d01c7521b17f1d6199))
+* **ui:** make delegated work reviewable, recoverable and easier to resume ([becd042](https://github.com/Bitterbot-AI/bitterbot-desktop/commit/becd0428f07848198573583ac7135602f2f9694e))
+
+
+### Bug Fixes
+
+* **agents:** report actions only after their tool call, and do not run fresh scripts unasked ([#461](https://github.com/Bitterbot-AI/bitterbot-desktop/issues/461)) ([9981c30](https://github.com/Bitterbot-AI/bitterbot-desktop/commit/9981c3013d51f0081ad5708bbc7644607f6d8155))
+* **gateway:** send the preview receipt to the UI so a new preview opens the pane ([#468](https://github.com/Bitterbot-AI/bitterbot-desktop/issues/468)) ([e7cac06](https://github.com/Bitterbot-AI/bitterbot-desktop/commit/e7cac06eb6dff290dfab1bd22e6333c661427ce7))
+* **ui:** open the Computer pane when the agent makes a preview ([#466](https://github.com/Bitterbot-AI/bitterbot-desktop/issues/466)) ([4d9003a](https://github.com/Bitterbot-AI/bitterbot-desktop/commit/4d9003adec6aa282d7e0fb9ba09534528c9d3bb3))
+
 ## [1.18.0](https://github.com/Bitterbot-AI/bitterbot-desktop/compare/v1.17.0...v1.18.0) (2026-12-18)
 
 
